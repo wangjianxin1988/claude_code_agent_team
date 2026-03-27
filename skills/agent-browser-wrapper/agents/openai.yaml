@@ -1,0 +1,55 @@
+name: agent-browser-wrapper
+description: |
+  Wrapper skill for agent-browser CLI by Vercel Labs.
+  Provides automated browser automation including navigation, form filling,
+  screenshots, data extraction, authentication management, and visual regression testing.
+  
+  Key features:
+  - Element referencing with @e1, @e2 (stable selectors)
+  - Annotated screenshots with numbered labels
+  - Multiple authentication methods (Auth Vault, State files, Profiles)
+  - Page diff and visual regression
+  - iOS simulator support
+  - Mobile/responsive testing
+  
+  Use when: navigating websites, filling forms, taking screenshots,
+  testing web apps, or any browser automation task.
+
+category: browser-automation
+provider: vercel-labs
+version: 0.19.0
+
+capabilities:
+  - navigation
+  - form-filling
+  - screenshot
+  - data-extraction
+  - authentication
+  - visual-regression
+  - mobile-testing
+
+requirements:
+  - nodejs
+  - npm
+  - playwright
+
+commands:
+  - name: open
+    description: Navigate to a URL
+    example: npx agent-browser open https://example.com
+  
+  - name: snapshot
+    description: Get interactive elements with refs
+    example: npx agent-browser snapshot -i
+  
+  - name: screenshot
+    description: Take screenshot
+    example: npx agent-browser screenshot --full ./page.png
+  
+  - name: fill
+    description: Fill form field
+    example: npx agent-browser fill "@e1" "text"
+  
+  - name: click
+    description: Click element
+    example: npx agent-browser click "@e2"

@@ -1,0 +1,57 @@
+{
+  "pending": [
+    {
+      "task_id": "dab5f3a4",
+      "data": {
+        "msg": "test"
+      },
+      "parallelizable": true,
+      "added_at": "2026-03-18T23:36:09.577669",
+      "status": "pending"
+    },
+    {
+      "task_id": "3dcd1d05",
+      "user": "test_user",
+      "message": "test message"
+    },
+    {
+      "task_id": "bfd56173",
+      "data": {
+        "msg": "test"
+      },
+      "parallelizable": true,
+      "added_at": "2026-03-18T23:50:40.839790",
+      "status": "pending"
+    }
+  ],
+  "running": [],
+  "completed": [
+    {
+      "task_id": "fe9381b2",
+      "result": "已修复完成",
+      "completed_at": "2026-03-18T23:37:54.044738"
+    },
+    {
+      "task_id": "d9b09649",
+      "completed_at": "2026-03-18T23:49:54.469818"
+    },
+    {
+      "task_id": "b047c4c7",
+      "result": "result",
+      "completed_at": "2026-03-18T23:50:40.848154"
+    },
+    {
+      "task_id": "d6c01261",
+      "completed_at": "2026-03-18T23:50:40.852218"
+    },
+    {
+      "task_id": "edc007eb",
+      "completed_at": "2026-03-18T23:58:58.481706"
+    },
+    {
+      "task_id": "91d51acc",
+      "completed_at": "2026-03-19T00:00:46.006001"
+    }
+  ],
+  "failed": []
+}

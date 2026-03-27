@@ -1,0 +1,121 @@
+{
+  "active_tasks": {
+    "38e0855a": {
+      "original_user": "user1",
+      "task_description": "test",
+      "created_at": "2026-03-18T23:36:09.575929",
+      "status": "dispatched",
+      "return_to": "caicai_coordinator"
+    },
+    "fe9381b2": {
+      "original_user": "ou_123",
+      "task_description": "帮我修复Bug",
+      "created_at": "2026-03-18T23:37:54.044738",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "result": "已修复完成",
+      "completed_by": "大力哥",
+      "completed_at": "2026-03-18T23:37:54.044738"
+    },
+    "3dcd1d05": {
+      "original_user": "test_user",
+      "task_description": "test message",
+      "created_at": "2026-03-18T23:46:51.855736",
+      "status": "received",
+      "return_to": "caicai_coordinator"
+    },
+    "d9b09649": {
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "task_description": "Test task",
+      "created_at": "2026-03-18T23:49:54.469818",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "dispatched_to": "tech-implementer",
+      "result": "Done",
+      "completed_by": "大力哥",
+      "completed_at": "2026-03-18T23:49:54.469818"
+    },
+    "task1": {
+      "original_user": "user1",
+      "task_description": "test",
+      "created_at": "2026-03-18T23:50:40.838288",
+      "status": "dispatched",
+      "return_to": "caicai_coordinator"
+    },
+    "b047c4c7": {
+      "original_user": "user1",
+      "task_description": "test task",
+      "created_at": "2026-03-18T23:50:40.847154",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "result": "result",
+      "completed_by": "agent1",
+      "completed_at": "2026-03-18T23:50:40.848154"
+    },
+    "d6c01261": {
+      "original_user": "user1",
+      "task_description": "test",
+      "created_at": "2026-03-18T23:50:40.850161",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "dispatched_to": "agent1",
+      "result": "done",
+      "completed_by": "agent1",
+      "completed_at": "2026-03-18T23:50:40.852218"
+    },
+    "edc007eb": {
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "task_description": "Test task",
+      "created_at": "2026-03-18T23:58:58.477572",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "dispatched_to": "tech-implementer",
+      "result": "Done",
+      "completed_by": "tech-implementer",
+      "completed_at": "2026-03-18T23:58:58.481706"
+    },
+    "91d51acc": {
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "task_description": "Test task",
+      "created_at": "2026-03-19T00:00:46.006001",
+      "status": "completed",
+      "return_to": "caicai_coordinator",
+      "dispatched_to": "tech-implementer",
+      "result": "Done",
+      "completed_by": "tech-implementer",
+      "completed_at": "2026-03-19T00:00:46.006001"
+    }
+  },
+  "return_queue": [
+    {
+      "task_id": "fe9381b2",
+      "result": "已修复完成",
+      "completed_by": "大力哥"
+    },
+    {
+      "task_id": "d9b09649",
+      "result": "Done",
+      "completed_by": "大力哥"
+    },
+    {
+      "task_id": "b047c4c7",
+      "result": "result",
+      "completed_by": "agent1"
+    },
+    {
+      "task_id": "d6c01261",
+      "result": "done",
+      "completed_by": "agent1"
+    },
+    {
+      "task_id": "edc007eb",
+      "result": "Done",
+      "completed_by": "tech-implementer"
+    },
+    {
+      "task_id": "91d51acc",
+      "result": "Done",
+      "completed_by": "tech-implementer"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Memory and personal notes
+memory/
+*.log
+*.tmp
+
+# Local settings (contain secrets)
+.claude/settings.local.json
+.claude/credentials*
+
+# Build artifacts
+dist/
+node_modules/
+*.pyc
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+*.pem
+*.key
+secrets/

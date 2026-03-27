@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "playwright": {
+      "name": "Playwright (Automation + MCP + Scraper)",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=playwright",
+      "source": "skillhub",
+      "version": "1.0.3"
+    },
+    "n8n": {
+      "name": "n8n",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=n8n",
+      "source": "skillhub",
+      "version": "2.0.0"
+    },
+    "filesystem-mcp": {
+      "name": "Filesystem MCP Server",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=filesystem-mcp",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "memory-pro": {
+      "name": "memory-pro",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=memory-pro",
+      "source": "skillhub",
+      "version": "2.5.0"
+    }
+  }
+}

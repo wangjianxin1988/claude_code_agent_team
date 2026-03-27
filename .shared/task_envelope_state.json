@@ -1,0 +1,93 @@
+{
+  "envelopes": {
+    "38e0855a": {
+      "task_id": "38e0855a",
+      "original_user": "user1",
+      "original_message": "test msg",
+      "context": {
+        "history": [],
+        "attachments": [],
+        "priority": "normal",
+        "deadline": null
+      },
+      "trace": [
+        {
+          "from": "coordinator",
+          "to": null,
+          "at": "2026-03-18T23:36:09.511131",
+          "action": "created"
+        }
+      ],
+      "created_at": "2026-03-18T23:36:09.511131"
+    },
+    "fe9381b2": {
+      "task_id": "fe9381b2",
+      "original_user": "ou_123",
+      "original_message": "帮我修复Bug",
+      "context": {},
+      "created_at": "2026-03-18T23:37:54.044738"
+    },
+    "3dcd1d05": {
+      "task_id": "3dcd1d05",
+      "original_user": "test_user",
+      "original_message": "test message",
+      "context": {},
+      "created_at": "2026-03-18T23:46:51.855736"
+    },
+    "d9b09649": {
+      "task_id": "d9b09649",
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "original_message": "Test task",
+      "context": {},
+      "created_at": "2026-03-18T23:49:54.469818"
+    },
+    "0e3757a5": {
+      "task_id": "0e3757a5",
+      "original_user": "user1",
+      "original_message": "test msg",
+      "context": {
+        "history": [],
+        "attachments": [],
+        "priority": "normal",
+        "deadline": null
+      },
+      "trace": [
+        {
+          "from": "coordinator",
+          "to": null,
+          "at": "2026-03-18T23:50:40.790206",
+          "action": "created"
+        }
+      ],
+      "created_at": "2026-03-18T23:50:40.790206"
+    },
+    "b047c4c7": {
+      "task_id": "b047c4c7",
+      "original_user": "user1",
+      "original_message": "test task",
+      "context": {},
+      "created_at": "2026-03-18T23:50:40.847154"
+    },
+    "d6c01261": {
+      "task_id": "d6c01261",
+      "original_user": "user1",
+      "original_message": "test",
+      "context": {},
+      "created_at": "2026-03-18T23:50:40.850161"
+    },
+    "edc007eb": {
+      "task_id": "edc007eb",
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "original_message": "Test task",
+      "context": {},
+      "created_at": "2026-03-18T23:58:58.477572"
+    },
+    "91d51acc": {
+      "task_id": "91d51acc",
+      "original_user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "original_message": "Test task",
+      "context": {},
+      "created_at": "2026-03-19T00:00:46.006001"
+    }
+  }
+}

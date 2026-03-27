@@ -1,0 +1,15 @@
+﻿=== Claude Code + MiniMax Setup Results ===
+time: 2026-03-27 09:40
+
+✅ Claude Code CLI installed: v2.1.85
+✅ API key and base URL confirmed: api.minimax.io/anthropic + MiniMax-M2.7 model
+✅ Authentication works (API key is valid)
+❌ Model name rejected: "MiniMax-M2.7" not recognized by Claude Code
+❌ Claude Code CLI hangs in non-interactive mode (exec) - known limitation
+✅ OpenClaw already uses MiniMax-M2.7-highspeed as default model
+
+Key finding: Claude Code on Windows requires interactive terminal. 
+In exec/non-interactive mode, it hangs after auth even with --print flag.
+
+The task "claude-code-minimax-setup" is PARTIALLY DONE.
+Claude Code is installed and can authenticate, but can't run commands via exec.

@@ -1,0 +1,60 @@
+name: browser-use-wrapper
+description: |
+  Wrapper skill for browser-use CLI.
+  Provides browser automation with unique AI-powered task execution.
+  Supports local Chromium, real Chrome, and cloud browsers.
+  
+  Key features:
+  - AI-powered browser tasks (unique feature)
+  - Cloud browser (no local Chrome needed)
+  - Profile and cookie synchronization
+  - Local development tunnels
+  - Python execution in browser context
+  - JavaScript evaluation
+  
+  Use when: AI-driven browser automation, cloud browsing,
+  local dev testing, or when agent-browser is not available.
+
+category: browser-automation
+provider: browser-use
+version: 0.12.2
+
+capabilities:
+  - navigation
+  - form-filling
+  - screenshot
+  - data-extraction
+  - ai-tasks
+  - cloud-browser
+  - profile-sync
+  - tunnel
+  - python-execution
+
+requirements:
+  - python-3.11+
+  - browser-use-package
+
+commands:
+  - name: open
+    description: Navigate to a URL
+    example: browser-use open https://example.com
+  
+  - name: state
+    description: Get page state with element indices
+    example: browser-use state
+  
+  - name: screenshot
+    description: Take screenshot
+    example: browser-use screenshot ./page.png
+  
+  - name: input
+    description: Fill form field
+    example: browser-use input 2 "text"
+  
+  - name: click
+    description: Click element
+    example: browser-use click 5
+  
+  - name: run
+    description: Run AI-powered task (unique)
+    example: browser-use -b remote run "Search for AI news"

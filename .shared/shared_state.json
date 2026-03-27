@@ -1,0 +1,107 @@
+{
+  "context": {
+    "test": {
+      "value": "value",
+      "updated_at": "2026-03-18T23:50:40.790206"
+    }
+  },
+  "tasks": {
+    "fe9381b2": {
+      "user": "ou_123",
+      "message": "帮我修复Bug",
+      "agent": "tech-implementer",
+      "status": "completed",
+      "result": "已修复完成"
+    },
+    "3dcd1d05": {
+      "user": "test_user",
+      "message": "test message",
+      "status": "received"
+    },
+    "d9b09649": {
+      "user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "message": "Test task",
+      "status": "completed",
+      "result": "Done"
+    },
+    "b047c4c7": {
+      "user": "user1",
+      "message": "test task",
+      "agent": "agent1",
+      "status": "completed",
+      "result": "result"
+    },
+    "d6c01261": {
+      "user": "user1",
+      "message": "test",
+      "status": "completed",
+      "result": "done"
+    },
+    "edc007eb": {
+      "user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "message": "Test task",
+      "status": "completed",
+      "result": "Done"
+    },
+    "91d51acc": {
+      "user": "ou_207fdd644519b1d8b9b1c4ba79600d12",
+      "message": "Test task",
+      "status": "completed",
+      "result": "Done"
+    }
+  },
+  "history": [
+    {
+      "action": "dispatch",
+      "task_id": "fe9381b2",
+      "agent": "tech-implementer",
+      "at": "2026-03-18T23:37:54.044738"
+    },
+    {
+      "action": "complete",
+      "task_id": "fe9381b2",
+      "agent": "大力哥",
+      "result": "已修复完成",
+      "at": "2026-03-18T23:37:54.044738"
+    },
+    {
+      "task_id": "d9b09649",
+      "agent": "大力哥",
+      "action": "completed",
+      "at": "2026-03-18T23:49:54.469818"
+    },
+    {
+      "action": "dispatch",
+      "task_id": "b047c4c7",
+      "agent": "agent1",
+      "at": "2026-03-18T23:50:40.847154"
+    },
+    {
+      "action": "complete",
+      "task_id": "b047c4c7",
+      "agent": "agent1",
+      "result": "result",
+      "at": "2026-03-18T23:50:40.848154"
+    },
+    {
+      "task_id": "d6c01261",
+      "agent": "agent1",
+      "action": "completed",
+      "at": "2026-03-18T23:50:40.852218"
+    },
+    {
+      "task_id": "edc007eb",
+      "agent": "tech-implementer",
+      "action": "completed",
+      "at": "2026-03-18T23:58:58.481706"
+    },
+    {
+      "task_id": "91d51acc",
+      "agent": "tech-implementer",
+      "action": "completed",
+      "at": "2026-03-19T00:00:46.006001"
+    }
+  ],
+  "agents": {},
+  "last_updated": "2026-03-18T23:50:40.790206"
+}
